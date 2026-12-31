@@ -128,18 +128,18 @@ export function Contact() {
               <input type="hidden" name="form-name" value="contact" />
               <p className="hidden">
                 <label>
-                  Don't fill this out: <input name="bot-field" />
+                  Don't fill this out: <input name="bot-field" autoComplete="off" tabIndex={-1} />
                 </label>
               </p>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block">
                   <span className="mb-2 block font-mono text-xs text-slate-400">name</span>
-                  <input name="name" required placeholder="John Doe" className={field} />
+                  <input name="name" autoComplete="name" required placeholder="John Doe" className={field} />
                 </label>
                 <label className="block">
                   <span className="mb-2 block font-mono text-xs text-slate-400">email</span>
-                  <input name="email" type="email" required placeholder="john@company.com" className={field} />
+                  <input name="email" type="email" autoComplete="email" required placeholder="john@company.com" className={field} />
                 </label>
               </div>
               <label className="block">

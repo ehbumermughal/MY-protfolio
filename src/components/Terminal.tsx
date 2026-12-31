@@ -268,6 +268,8 @@ export function Terminal() {
             {prompt}
             <input
               ref={input}
+              id="terminal-command"
+              name="command"
               value={value}
               onChange={(e) => setValue(e.target.value)}
               onKeyDown={onKey}
