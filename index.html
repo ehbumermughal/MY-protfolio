@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05070d" />
+    <title>Umer — Full Stack Developer · React / Node / PostgreSQL</title>
+    <meta
+      name="description"
+      content="Umer, full stack developer working with React, Next.js, Node.js, NestJS and PostgreSQL."
+    />
+
+    <!-- Social share preview (LinkedIn / WhatsApp / X). public/og.png (1200x630) add karein. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Umer — Full Stack Developer · React / Node / PostgreSQL" />
+    <meta
+      property="og:description"
+      content="Full stack developer working with React, Next.js, Node.js, NestJS and PostgreSQL."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Netlify Forms: yeh chhupa hua form Netlify ko deploy ke waqt contact form pehchanne deta hai. -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+      <input type="text" name="bot-field" />
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
